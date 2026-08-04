@@ -1,0 +1,25 @@
+node_modules/
+.npm-cache/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# 本地测试产物（浏览器/引擎验证截图与临时 PDF）
+.test-pdf/
+.probe-dir/
+.probe.tmp
+.workbuddy/
+build*.log
+install.log
+
+.env
+.env.local
+.env*.local
+
+.DS_Store
+Thumbs.db
+
+# 构建时由 scripts/copy-pdf-worker.mjs 生成
+public/pdf.worker.min.mjs

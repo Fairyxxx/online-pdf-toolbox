@@ -1,0 +1,41 @@
+{
+  "name": "pdf-toolbox",
+  "version": "1.1.0",
+  "private": true,
+  "description": "在线 PDF 工具箱 - 纯浏览器端处理，文件不上传",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "predev": "node scripts/copy-pdf-worker.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-pdf-worker.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "docx": "^9.0.0",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.475.0",
+    "next": "^15.1.0",
+    "next-themes": "^0.4.4",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "postcss": "^8.5.0",
+    "puppeteer-core": "^25.4.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
